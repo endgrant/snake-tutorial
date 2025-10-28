@@ -1,0 +1,10 @@
+name = "noki"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Grant"]
+maintainers = ["Grant <example@example.com>"]
+maintainers-logins = ["endgrant"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
